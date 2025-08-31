@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkout Page Preview</title>
+
+    <!-- Tailwind via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              canvas: "#FBF9F6",
+            },
+            borderRadius: {
+              "2xl": "1rem",
+            },
+            boxShadow: {
+              soft: "0 6px 20px rgba(0,0,0,0.06)",
+            },
+            fontFamily: {
+              sans: [
+                "Inter",
+                "system-ui",
+                "Segoe UI",
+                "Roboto",
+                "Helvetica",
+                "Arial",
+                "sans-serif",
+              ],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+
+  <!-- Sticky Header -->
+<header class="sticky top-0 z-50 bg-[#FBF9F6] border-b">
+  <div class="max-w-7xl mx-auto px-4 h-20 flex items-center justify-between">
+    <!-- Left: Rounded button -->
+    <div>
+      <button
+        class="px-4 py-2 border border-gray-400 rounded-full text-sm hover:bg-gray-100 transition"
+      >
+        WHICH MANUKA IS FOR ME?
+      </button>
+    </div>
+
+    <!-- Center: Logo + Company Name -->
+    <div class="flex flex-col items-center">
+      <!-- Replace src with your own logo path -->
+      <img
+        src="logo.png"
+        alt="Company Logo"
+        class="h-6 mb-1"
+        onerror="this.style.display='none';"
+      />
+      <span class="text-xs tracking-widest font-semibold">
+        NEW ZEALAND<br />HONEY CO.
+      </span>
+    </div>
+
+    <!-- Right: Navigation + Icons -->
+    <div class="flex items-center gap-6 text-sm">
+      <nav class="hidden md:flex items-center gap-6">
+        <a href="#shop" class="hover:underline">Shop</a>
+        <a href="#explore" class="hover:underline">Explore</a>
+        <a href="#about" class="hover:underline">About</a>
+        <a href="#rewards" class="hover:underline">Rewards</a>
+        <a href="#contact" class="hover:underline">Contact</a>
+      </nav>
+      <!-- Icons -->
+      <div class="flex items-center gap-4 text-gray-700">
+        <button aria-label="Account">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="h-5 w-5"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M5.121 17.804A9 9 0 1118.88 17.804M15 11a3 3 0 11-6 0 3 3 0 016 0z"
+            />
+          </svg>
+        </button>
+        <button aria-label="Search">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="h-5 w-5"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M8 16a8 8 0 100-16 8 8 0 000 16zm12-2l-4.35-4.35"
+            />
+          </svg>
+        </button>
+        <button aria-label="Cart" class="relative">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="h-5 w-5"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-1.34 5.36A1 1 0 007 20h10a1 1 0 00.96-.74L21 13"
+            />
+          </svg>
+          <span
+            class="absolute -top-1 -right-1 bg-orange-400 text-white text-xs font-bold rounded-full px-1"
+            >0</span
+          >
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+  <body class="min-h-screen bg-canvas p-6 space-y-12 font-sans">
+
+    <!-- Catalog Section -->
+    <section>
+      <h2 class="text-3xl font-bold mb-6">Product Catalog</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-2xl shadow-soft p-4 flex flex-col items-center">
+          <img src="/src/assets/image1_apple.jpg" alt="Apple"
+            class="w-32 h-32 object-cover rounded-xl mb-2" />
+          <h3 class="text-xl font-semibold">Apple</h3>
+          <p class="text-gray-700">$2.00</p>
+          <button class="mt-3 px-4 py-2 bg-blue-600 text-white rounded-xl hover:bg-blue-700 transition">
+            Add to Cart
+          </button>
+        </div>
+        <div class="bg-white rounded-2xl shadow-soft p-4 flex flex-col items-center">
+          <img src="/src/assets/Banana_image2.webp" alt="Banana"
+            class="w-32 h-32 object-cover rounded-xl mb-2" />
+          <h3 class="text-xl font-semibold">Banana</h3>
+          <p class="text-gray-700">$1.00</p>
+          <button class="mt-3 px-4 py-2 bg-blue-600 text-white rounded-xl hover:bg-blue-700 transition">
+            Add to Cart
+          </button>
+        </div>
+        <div class="bg-white rounded-2xl shadow-soft p-4 flex flex-col items-center">
+          <img src="/src/assets/orange_image3.jpeg" alt="Orange"
+            class="w-32 h-32 object-cover rounded-xl mb-2" />
+          <h3 class="text-xl font-semibold">Orange</h3>
+          <p class="text-gray-700">$1.50</p>
+          <button class="mt-3 px-4 py-2 bg-blue-600 text-white rounded-xl hover:bg-blue-700 transition">
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+      <div class="mt-10 border-t pt-4">
+        <h3 class="text-2xl font-bold mb-2">Checkout</h3>
+        <p>Your cart is empty.</p>
+        <p class="text-lg font-semibold">Total: $0.00</p>
+        <button
+          class="mt-4 px-6 py-2 bg-green-600 text-white rounded-xl hover:bg-green-700">
+          Proceed to Pay
+        </button>
+      </div>
+    </section>
+
+    <section id="checkboxes" class="mt-12">
+  <h2 class="text-2xl font-bold mb-4">Nested Checkbox</h2>
+
+  <!-- Select All -->
+  <div class="mb-4">
+    <label class="inline-flex items-center space-x-2">
+      <input type="checkbox" id="selectAll" class="w-4 h-4" />
+      <span>Select All</span>
+    </label>
+  </div>
+
+  <!-- Fruits -->
+  <div class="mb-4 bg-white shadow rounded-lg p-4">
+    <label class="inline-flex items-center space-x-2 mb-2">
+      <input
+        type="checkbox"
+        class="category w-4 h-4"
+        data-group="fruits"
+      />
+      <span class="font-medium">Fruits</span>
+    </label>
+    <div class="ml-6 flex flex-col space-y-1">
+      <label class="inline-flex items-center space-x-2">
+        <input type="checkbox" class="fruit w-4 h-4" /> <span>Apple</span>
+      </label>
+      <label class="inline-flex items-center space-x-2">
+        <input type="checkbox" class="fruit w-4 h-4" /> <span>Banana</span>
+      </label>
+      <label class="inline-flex items-center space-x-2">
+        <input type="checkbox" class="fruit w-4 h-4" /> <span>Orange</span>
+      </label>
+    </div>
+  </div>
+
+  <!-- Vegetables -->
+  <div class="mb-4 bg-white shadow rounded-lg p-4">
+    <label class="inline-flex items-center space-x-2 mb-2">
+      <input
+        type="checkbox"
+        class="category w-4 h-4"
+        data-group="vegetables"
+      />
+      <span class="font-medium">Vegetables</span>
+    </label>
+    <div class="ml-6 flex flex-col space-y-1">
+      <label class="inline-flex items-center space-x-2">
+        <input type="checkbox" class="vegetable w-4 h-4" /> <span>Carrot</span>
+      </label>
+      <label class="inline-flex items-center space-x-2">
+        <input type="checkbox" class="vegetable w-4 h-4" /> <span>Broccoli</span>
+      </label>
+      <label class="inline-flex items-center space-x-2">
+        <input type="checkbox" class="vegetable w-4 h-4" /> <span>Potato</span>
+      </label>
+    </div>
+  </div>
+
+  <!-- Submit Button -->
+  <div class="mt-6">
+    <button
+      id="submitSelection"
+      class="px-6 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition"
+    >
+      Submit Selection
+    </button>
+  </div>
+</section>
+
+<script>
+  // Nested checkbox logic
+  const selectAll = document.getElementById("selectAll");
+  const categoryBoxes = document.querySelectorAll(".category");
+  const fruits = document.querySelectorAll(".fruit");
+  const vegetables = document.querySelectorAll(".vegetable");
+
+  selectAll.addEventListener("change", (e) => {
+    const checked = e.target.checked;
+    [...categoryBoxes, ...fruits, ...vegetables].forEach(
+      (cb) => (cb.checked = checked)
+    );
+  });
+
+  categoryBoxes.forEach((cb) => {
+    cb.addEventListener("change", (e) => {
+      const group = e.target.dataset.group;
+      if (group === "fruits") {
+        fruits.forEach((f) => (f.checked = e.target.checked));
+      } else if (group === "vegetables") {
+        vegetables.forEach((v) => (v.checked = e.target.checked));
+      }
+      updateSelectAll();
+    });
+  });
+
+  [...fruits, ...vegetables].forEach((cb) => {
+    cb.addEventListener("change", () => {
+      updateCategory("fruits", fruits);
+      updateCategory("vegetables", vegetables);
+      updateSelectAll();
+    });
+  });
+
+  function updateCategory(group, items) {
+    const categoryBox = document.querySelector(
+      .category[data-group="${group}"]
+    );
+    categoryBox.checked = [...items].every((i) => i.checked);
+  }
+
+  function updateSelectAll() {
+    selectAll.checked =
+      [...fruits].every((f) => f.checked) &&
+      [...vegetables].every((v) => v.checked);
+  }
+
+  // Submit button logic
+  document.getElementById("submitSelection").addEventListener("click", () => {
+    const selectedItems = [
+      ...document.querySelectorAll(
+        ".fruit:checked, .vegetable:checked"
+      ),
+    ].map((el) => el.parentNode.textContent.trim());
+
+    if (selectedItems.length === 0) {
+      alert("No items selected.");
+    } else {
+      alert("You selected: " + selectedItems.join(", "));
+    }
+  });
+</script>
+
+  </body>
+</html>
